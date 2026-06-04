@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+.navbar {
+    background-color: #1976d2 !important;
+}
+
+.navbar-brand {
+    color: #fff !important;
+    font-weight: 700;
+}
+
+.nav-link {
+    color: rgba(255,255,255,0.85) !important;
+}
+
+.nav-link:hover {
+    color: #fff !important;
+}
+
+.hero {
+    background: linear-gradient(135deg, #1976d2 0%, #0d47a1 100%);
+    color: #fff;
+    padding: 80px 0 60px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-weight: 700;
+    font-size: 2.5rem;
+}
+
+.btn-register {
+    background-color: #43a047;
+    color: #fff;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn-register:hover {
+    background-color: #2e7d32;
+    color: #fff;
+}
+
+.section-title {
+    font-weight: 700;
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+}
+
+.program-list .list-group-item {
+    border-left: 4px solid #1976d2;
+    margin-bottom: 6px;
+    border-radius: 4px;
+}
+
+.card {
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+}
+
+.card-title {
+    font-weight: 700;
+}
+
+footer {
+    background-color: #212121;
+    color: #bdbdbd;
+    padding: 24px 0;
+    text-align: center;
+}
+
+footer a {
+    color: #90caf9;
+    text-decoration: none;
+}
